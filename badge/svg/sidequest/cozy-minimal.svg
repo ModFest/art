@@ -1,0 +1,29 @@
+
+        <svg width="56" height="56" viewBox="0 0 56 56" fill="none" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+            <rect width="56" height="56" rx="8.4" fill="url(#paint0_linear_1_62)"/>
+            <rect x="1.05" y="1.05" width="54" height="54" rx="7.35" stroke="white" stroke-opacity="0.15" stroke-width="2.1"/>
+        <g filter="url(#filter0_d_1_62)">
+            <rect x="8" y="8" width="40" height="40" fill="url(#pattern0_1_62)"/>
+        </g>
+            <defs>
+                <filter id="filter0_d_1_62" x="2.28571" y="2.28571" width="51.4286" height="51.4286" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+                    <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+                    <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+                    <feOffset/>
+                    <feGaussianBlur stdDeviation="2.85714"/>
+                    <feComposite in2="hardAlpha" operator="out"/>
+                    <feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.25 0"/>
+                    <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_62"/>
+                    <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_62" result="shape"/>
+                </filter>
+                <pattern id="pattern0_1_62" patternContentUnits="objectBoundingBox" width="1" height="1">
+                    <use xlink:href="#image0_1_62" transform="scale(0.00195312)"/>
+                </pattern>
+                <linearGradient id="paint0_linear_1_62" x1="28" y1="0" x2="28" y2="56" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#3b4823"/>
+                    <stop offset="1" stop-color="#1c2b10"/>
+                </linearGradient>
+                <image id="image0_1_62" width="512" height="512" xlink:href="data:image/svg+xml;base64,PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0iVVRGLTgiIHN0YW5kYWxvbmU9Im5vIj8+CjwhRE9DVFlQRSBzdmcgUFVCTElDICItLy9XM0MvL0RURCBTVkcgMS4xLy9FTiIgImh0dHA6Ly93d3cudzMub3JnL0dyYXBoaWNzL1NWRy8xLjEvRFREL3N2ZzExLmR0ZCI+Cjxzdmcgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgdmlld0JveD0iMCAwIDE4MCAxODEiIHZlcnNpb249IjEuMSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIiB4bWxuczp4bGluaz0iaHR0cDovL3d3dy53My5vcmcvMTk5OS94bGluayIgeG1sOnNwYWNlPSJwcmVzZXJ2ZSIgeG1sbnM6YWZmaW5pdHk9Imh0dHBzOi8vd3d3LmFmZmluaXR5LnN0dWRpby8iIHN0eWxlPSJmaWxsLXJ1bGU6ZXZlbm9kZDtjbGlwLXJ1bGU6ZXZlbm9kZDtzdHJva2UtbWl0ZXJsaW1pdDoxMDsiPgogICAgPGcgdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsMSwtMjIwLC00MjM3KSI+CiAgICAgICAgPGcgdHJhbnNmb3JtPSJtYXRyaXgoMSwwLDAsMSwzLDI3ODcuMzQzNzc2KSI+CiAgICAgICAgICAgIDxnIGlkPSJzaWRlcXVlc3QtdHJhbnNwYXJlbnQiIGFmZmluaXR5OmlkPSJzaWRlcXVlc3QvdHJhbnNwYXJlbnQiIHRyYW5zZm9ybT0ibWF0cml4KDAuOSwwLDAsMC45LDIxNywxNDUwLjAwNDgzOSkiPgogICAgICAgICAgICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiIHN0eWxlPSJmaWxsOm5vbmU7Ii8+CiAgICAgICAgICAgICAgICA8Y2xpcFBhdGggaWQ9Il9jbGlwMSI+CiAgICAgICAgICAgICAgICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiLz4KICAgICAgICAgICAgICAgIDwvY2xpcFBhdGg+CiAgICAgICAgICAgICAgICA8ZyBjbGlwLXBhdGg9InVybCgjX2NsaXAxKSI+CiAgICAgICAgICAgICAgICAgICAgPGcgaWQ9Imc3LTQiIHRyYW5zZm9ybT0ibWF0cml4KDEsMCwwLDEsMC4wNDY4NjYsMC4wNTAwNzgpIj4KICAgICAgICAgICAgICAgICAgICAgICAgPGNsaXBQYXRoIGlkPSJfY2xpcDIiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPHJlY3QgeD0iMCIgeT0iMCIgd2lkdGg9IjIwMCIgaGVpZ2h0PSIyMDAiLz4KICAgICAgICAgICAgICAgICAgICAgICAgPC9jbGlwUGF0aD4KICAgICAgICAgICAgICAgICAgICAgICAgPGcgY2xpcC1wYXRoPSJ1cmwoI19jbGlwMikiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGcgaWQ9InNxdWFyZSIgdHJhbnNmb3JtPSJtYXRyaXgoMS4xMTExMSwwLDAsMS4xMTExMSwtMTEuMTA5NywtMTEuMTExMSkiPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgIDxwYXRoIGlkPSJwYXRoMiIgZD0iTTMxLjQsODguNkw4OC42LDMxLjRDOTQuOSwyNS4xIDEwNS4yLDI1LjEgMTExLjUsMzEuNEwxNjguNyw4OC42QzE3NSw5NC45IDE3NSwxMDUuMiAxNjguNywxMTEuNUwxMTEuNSwxNjguN0MxMDUuMiwxNzUgOTQuOSwxNzUgODguNiwxNjguN0wzMS40LDExMS41QzI1LjEsMTA1LjEgMjUuMSw5NC45IDMxLjQsODguNloiIHN0eWxlPSJmaWxsOnJnYigyNTUsMjAwLDE3MCk7ZmlsbC1ydWxlOm5vbnplcm87c3Ryb2tlOnJnYigxNDMsODMsNjUpO3N0cm9rZS13aWR0aDoxMy43N3B4OyIvPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPC9nPgogICAgICAgICAgICAgICAgICAgICAgICAgICAgPGcgaWQ9ImcxMyI+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPGNpcmNsZSBpZD0icGF0aDEwLTQiIGN4PSIxMDAiIGN5PSIxMzcuMjIyIiByPSIyMCIgc3R5bGU9ImZpbGw6cmdiKDIzMCwxNDYsOSk7Ii8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHBhdGggaWQ9ImNpcmNsZTEwIiBkPSJNMTI1LDMwLjU1NkMxMjcuMTkxLDE2LjkyMyAxMTMuODA3LDUuNTU2IDEwMCw1LjU1NkM4Ni4xOTMsNS41NTYgNzIuODA5LDE2LjkyMyA3NSwzMC41NTZMODUsOTIuNzc4Qzg2LjMxNSwxMDAuOTU3IDkxLjcxNiwxMDcuNzc4IDEwMCwxMDcuNzc4QzEwOC4yODQsMTA3Ljc3OCAxMTMuNjg1LDEwMC45NTcgMTE1LDkyLjc3OEwxMjUsMzAuNTU2WiIgc3R5bGU9ImZpbGw6cmdiKDIzMCwxNDYsOSk7Ii8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgPHBhdGggaWQ9InBhdGg0IiBkPSJNMTI1LDMwLjU1NkMxMjcuMTkxLDE2LjkyMyAxMTMuODA3LDUuNTU2IDEwMCw1LjU1NkM4Ni4xOTMsNS41NTYgNzIuODA5LDE2LjkyMyA3NSwzMC41NTZMODUsOTIuNzc4Qzg2LjMxNSwxMDAuOTU3IDkxLjcxNiwxMDcuNzc4IDEwMCwxMDcuNzc4QzEwOC4yODQsMTA3Ljc3OCAxMTMuNjg1LDEwMC45NTcgMTE1LDkyLjc3OEwxMjUsMzAuNTU2WiIgc3R5bGU9ImZpbGw6cmdiKDIzMCwxNDYsOSk7Ii8+CiAgICAgICAgICAgICAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgICAgICAgICAgICAgIDwvZz4KICAgICAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgICAgICA8L2c+CiAgICAgICAgICAgIDwvZz4KICAgICAgICA8L2c+CiAgICA8L2c+Cjwvc3ZnPgo=" />
+            </defs>
+        </svg>
+        
